@@ -71,8 +71,7 @@ This, is where I come across a design dilemma. The Supermini has the exact amoun
 I could also resize the board, but I can't move onto cad from there. 
 I could then work on the firmware instead, but I still don't know if I want to use ZMK as opposed to RMK because rust is coolio
 
-30 September 2026 5Hrs
----
+## 30 September 2026 5Hrs
 *Keeb ends in less than a day... I must lock in.*
 
 I proceeded to spend time assigning 3d models to each of these switches and all the stabilisers. I then added the mounting holes. 
@@ -101,3 +100,12 @@ Anyway it's almost 30 September 11:59PM EST, I should REALLY get to finishing it
 I then exported a quick bom from KiCad, the PCB one. I speedran a case, still not my best work. The pcb still needs a bit of routing and shifting around to make it all efficient.
 
 ![Case Render](<assets/Screenshot 2026-10-01 165726.png>)
+
+## 11 December 2026 - 2 hours
+So, a few wow things have happened. 
+
+Keeby got left in the dark by its sponsor and orgs. 8 day interlude after Keeby ended, forms still  open. A *meta* post was made, and a few days later the org returned to DM me and a few others to reject my project requesting bom.CSV changes. Wowie this got merged into the wonderful hardware program called Fabricate. I have a lot more time now so I can maybe make this look better and actually work with all the features I would ever want???
+
+So I should probably start adding links/prices to the bom. then actually make switch decisions.
+
+Doing that for a bit

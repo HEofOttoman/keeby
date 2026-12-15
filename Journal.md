@@ -5,19 +5,19 @@
 |Total Hours|~15+|
 
 ## 21-22 July 26 - ~1-1.5hr
-![210726](assets/210726.png)
+![210726](<assets/210726.png>)
 
 I have begun writing this journal. Installed marbastlib. Don't have a plan for my design yet, should probably think about that soon. Put down the basics of the schematic I think I'll use. Some labels here and there. Drawing schematics is just so satisfying, yk?
 
 The next day I worked on the columns more. Tried the first import to the pcb.
-![i should get a plan](assets/planpls.png)
+![i should get a plan](<assets/planpls.png>)
 
 ## 1 September 26 ~2.5hrs
 Oh boy, it's been a while. Keeb's ending in a 30 days so I should really get cracking! I've been going back to the drawing board, since I probably really need to figure out a layout before going anywhere else at this stage. I opened a new document in Krita for hardware ideas, which is probably bad for efficiency and other methods exist, but idk. I like the compact design of [this keyboard by Tap](https://hackclub.slack.com/archives/C0ATP7MTNPJ/p1784718798722599) specifically because of the way the arrow keys are compacted with the rest of the layout. 
 
 From my design ideas, the calculations have yielded ***87(75%)-98(96%)*** keys layedout compactly! I think that's all I need to know to start working on my PCB!
 
-![planning 1](assets/planning1.png)![planning 2](assets/planning2.png)
+![planning 1](<assets/planning1.png>)![planning 2](<assets/planning2.png>)
 
 One of the things I also thought about (but didn't really need to at this stage come to think about it) was [keyboard mounting styles](https://www.monsgeek.com/blog/comprehensive-guide-to-keyboard-mounting-styles/).
 
@@ -101,11 +101,15 @@ I then exported a quick bom from KiCad, the PCB one. I speedran a case, still no
 
 ![Case Render](<assets/Screenshot 2026-10-01 165726.png>)
 
-## 11 December 2026 - 2 hours
+## 11 December 2026: Documentation - 2 hours
 So, a few wow things have happened. 
 
 Keeby got left in the dark by its sponsor and orgs. 8 day interlude after Keeby ended, forms still  open. A *meta* post was made, and a few days later the org returned to DM me and a few others to reject my project requesting bom.CSV changes. Wowie this got merged into the wonderful hardware program called Fabricate. I have a lot more time now so I can maybe make this look better and actually work with all the features I would ever want???
 
 So I should probably start adding links/prices to the bom. then actually make switch decisions.
 
-Doing that for a bit
+Doing that for a bit..
+
+Yeah I'm still polishing the bom for an unfinished keyboard rn 🥀. It is December 14, and I have just decided to move everything about the BOM to a Google Sheet from an idea planted to me by fabricate submission guides. It's easier to maintain than markdown now.
+It is far more than 3 hours now.
+[screenshot of sheets]
